@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+{%- if shop.password_enabled -%}
+Disallow: /
+{%- endif -%}
+Disallow: /admin
+Disallow: /cart
+Disallow: /orders
+Disallow: /checkout
+Disallow: /carts
+Disallow: /account
+Disallow: /collections/*/pos
+Disallow: /apps
+Disallow: /api
+Disallow: /services
+Disallow: /*design_theme*
+
+Sitemap: {{ shop.url }}/sitemap.xml

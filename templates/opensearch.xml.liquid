@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>{{ shop.name | truncate: 16 }}</ShortName>
+  <LongName>{{ shop.name }} Search</LongName>
+  <Description>{{ shop.description | strip_html | truncate: 1024 }}</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Image width="32" height="32" type="image/x-icon">{{ settings.favicon | image_url: width: 32, height: 32 }}</Image>
+  <Url type="text/html" template="{{ shop.url }}/search?q={searchTerms}">
+    <Param name="q" value="{searchTerms}" />
+  </Url>
+  <Url type="application/atom+xml" template="{{ shop.url }}/search.atom?q={searchTerms}">
+    <Param name="q" value="{searchTerms}" />
+  </Url>
+  <Url type="application/rss+xml" template="{{ shop.url }}/search.rss?q={searchTerms}">
+    <Param name="q" value="{searchTerms}" />
+  </Url>
+  <Language>{{ request.locale.iso_code }}</Language>
+  <Contact>{{ shop.email }}</Contact>
+  <Tags>{{ shop.name }} shopping ecommerce</Tags>
+  <Query role="example" searchTerms="example product" />
+  <Developer>{{ shop.name }}</Developer>
+  <Attribution>{{ shop.name }}</Attribution>
+  <SyndicationRight>open</SyndicationRight>
+  <AdultContent>false</AdultContent>
+  <Language>*</Language>
+</OpenSearchDescription>

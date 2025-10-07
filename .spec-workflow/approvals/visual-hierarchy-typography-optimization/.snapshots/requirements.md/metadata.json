@@ -1,0 +1,14 @@
+{
+  "filePath": ".spec-workflow/specs/visual-hierarchy-typography-optimization/requirements.md",
+  "currentVersion": 1,
+  "snapshots": [
+    {
+      "version": 1,
+      "filename": "snapshot-001.json",
+      "timestamp": "2025-10-07T01:46:37.109Z",
+      "trigger": "initial",
+      "approvalId": "approval_1759801597105_er60cq7gt",
+      "approvalTitle": "视觉层次和排版系统优化需求规格审查"
+    }
+  ]
+}
