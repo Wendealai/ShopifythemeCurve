@@ -410,10 +410,6 @@
   row-gap: var(--grid-mobile-vertical-spacing);
 }
 
-.multirow .image-with-text {
-  min-height: 29.6rem;
-}
-
 .multirow .image-with-text__media-item {
   display: flex;
   align-items: flex-end;
@@ -422,19 +418,6 @@
 .multirow .image-with-text__content {
   justify-content: flex-end;
   align-self: flex-end;
-  padding-bottom: 0;
-}
-
-@media screen and (min-width: 990px) {
-  .multirow .image-with-text__content {
-    padding-bottom: 0;
-  }
-}
-
-@media screen and (min-width: 750px) {
-  .multirow .image-with-text {
-    min-height: 46rem;
-  }
 }
 
 @media screen and (min-width: 750px) {
