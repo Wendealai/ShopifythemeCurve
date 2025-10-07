@@ -414,6 +414,11 @@
   min-height: 29.6rem;
 }
 
+.multirow .image-with-text__media-item {
+  display: flex;
+  align-items: flex-end;
+}
+
 .multirow .image-with-text__content {
   justify-content: flex-end;
   align-self: flex-end;
