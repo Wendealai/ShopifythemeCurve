@@ -417,6 +417,13 @@
 .multirow .image-with-text__content {
   justify-content: flex-end;
   align-self: flex-end;
+  padding-bottom: 0;
+}
+
+@media screen and (min-width: 990px) {
+  .multirow .image-with-text__content {
+    padding-bottom: 0;
+  }
 }
 
 @media screen and (min-width: 750px) {
